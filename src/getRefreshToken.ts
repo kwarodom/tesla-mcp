@@ -32,8 +32,8 @@ if (!clientId || !clientSecret) {
 
 // Constants
 const AUTH_URL = 'https://auth.tesla.com/oauth2/v3';
-const PORT = 3000;
-const REDIRECT_URI = `http://localhost:${PORT}/callback`;
+const PORT = 4000;
+const REDIRECT_URI = 'https://armtesla.ngrok.dev/callback';
 const SCOPES = 'openid offline_access vehicle_device_data vehicle_cmds vehicle_charging_cmds';
 
 // Generate PKCE code verifier and challenge
